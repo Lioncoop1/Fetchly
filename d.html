@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Work In Progress</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: #121212;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .spinner {
+    width: 60px;
+    height: 60px;
+    border: 6px solid white;
+    border-top: 6px solid #00b76f;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 20px;
+  }
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  h1 {
+    color: #00b76f;
+    margin: 0 0 10px 0;
+  }
+  p {
+    font-size: 1.1rem;
+    color: #ddd;
+    margin: 0;
+  }
+</style>
+</head>
+<body>
+
+<div class="spinner"></div>
+<h1>Work In Progress</h1>
+<p>This feature is not ready yet. Please check back later!</p>
+
+</body>
+</html>
